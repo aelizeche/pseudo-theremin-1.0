@@ -17,3 +17,9 @@ Diseñar, construir y probar un theremin digital funcional capaz de generar nota
 | 21/10 | Desarrollo del software para convertir distancia en notas musicales. Implementación de la visualización de notas y semitonos en la pantalla OLED. | Sistema capaz de detectar la posición de la mano y mostrar la nota correspondiente. |
 | 28/10 | Integración del control de volumen mediante el segundo sensor. Calibración, pruebas finales y corrección de errores. | Theremin digital completamente funcional y documentado. |
 
+Video de funcionamiento
+https://drive.google.com/file/d/1mfEJQ5YtySUilr7jZ5k7MxfpQ3Ap4GCa/view?usp=drivesdk
+
+Instructables
+https://www.instructables.com/Theremin-Con-ESP32-S3/
+
